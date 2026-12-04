@@ -1,0 +1,33 @@
+EZ-Monatsfilter für mobile.de
+
+Installation
+1. Das ZIP in einen dauerhaften Ordner entpacken.
+2. In Chrome chrome://extensions öffnen, in Edge edge://extensions oder
+   in Brave brave://extensions.
+3. Den Entwicklermodus einschalten, „Entpackte Erweiterung laden“ wählen
+   und den Ordner auswählen, in dem die Datei manifest.json liegt.
+4. Die mobile.de-Ergebnisseite neu laden.
+
+Verwendung
+Links unter „Erstzulassung“ ein Von-Jahr wählen und im neuen Feld
+„Ab Monat“ den gewünschten Startmonat einstellen. Bei 2023 und November
+zählen Erstzulassungen ab einschließlich 11/2023, auch aus späteren
+Jahren. „Beliebig“ hebt den Monatsfilter auf.
+
+Die Auswahl gilt für die Suche im aktuellen Tab und bleibt bei
+Seitenwechsel oder Neuladen mit demselben Von-Jahr erhalten. Wird das
+Von-Jahr geändert oder entfernt, setzt sich die Monatsauswahl zurück.
+
+Das Add-on wertet die erkannten Inseratskarten auf der geladenen Seite
+aus. Die Angabe unter „Ab Monat“ zählt die sichtbaren Treffer dieser Seite.
+mobile.de zählt weiterhin alle Treffer der ursprünglichen Suche. Auch wenn
+eine Seite keine passenden Inserate enthält, kann die nächste welche haben.
+Inserate ohne eindeutiges EZ-Datum werden bei aktivem Filter ausgeblendet
+und separat gezählt. Über „Beliebig“ lassen sie sich wieder einblenden.
+Bei einem geänderten Seitenaufbau können Karten unerkannt bleiben.
+
+Die Erweiterung ist für die deutschsprachige Filterleiste auf
+https://suchen.mobile.de/fahrzeuge/search.html vorgesehen. Sie liest das
+Jahr aus der Such-URL und speichert Jahr und Monat im Sitzungsspeicher
+des Tabs. Sie sendet keine Daten und ändert gespeicherte Suchen und
+Suchbenachrichtigungen bei mobile.de nicht.

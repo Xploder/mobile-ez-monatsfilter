@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "EZ-Monatsfilter für mobile.de",
+  "version": "1.0.0",
+  "description": "Ergänzt die Fahrzeugsuche um einen Startmonat für das gewählte Erstzulassungsjahr.",
+  "content_scripts": [
+    {
+      "matches": ["https://suchen.mobile.de/fahrzeuge/search.html*"],
+      "js": ["filter.js"],
+      "css": ["filter.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
